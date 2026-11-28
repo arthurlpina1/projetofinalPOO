@@ -157,6 +157,7 @@ class Estacionamento:
         # escolher a vaga
         resp = input("Escolher a vaga? (s/n): ")
         if resp == "s":
+            est.mostrar_estacionamento()
             i, j = self.escolher_vaga(tipo_vaga)
         else:
             i, j = self.vaga_mais_proxima(tipo_vaga)
@@ -264,7 +265,7 @@ class Estacionamento:
         print(f"Faturamento: R$ {self.faturamento:.2f}")
 
 
-ordem = int(input("ordem da matriz: "))
+ordem = int(input("Tamanho do estacionamento (ordem da matriz): "))
 while ordem <= 0:
     print("A ordem deve ser maior que zero.")
     ordem = int(input("Digite a ordem da matriz: "))
