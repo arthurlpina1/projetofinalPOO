@@ -122,6 +122,10 @@ class Estacionamento:
             return
 
         placa = input("Placa: ").upper()
+        
+        while placa == "":
+            placa = input("A placa não pode ser vazia: ").upper()
+
         if self.buscar(placa) is not None:
             print("Esse veículo já está estacionado.")
             return
@@ -324,5 +328,5 @@ while True:
         print("Escolha uma opção válida")
 
 print()
-print("--- RESUMO FINAL ---")
+print("--RESUMO FINAL--")
 est.mostrar_estatisticas()
