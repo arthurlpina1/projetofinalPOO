@@ -238,7 +238,8 @@ class Estacionamento:
             print("Veículo não encontrado.")
             return
 
-        i, j = posicao
+        i = posicao[0]
+        j = posicao[1]
         veiculo = self.vagas[i][j]
 
         nova_placa = input("Nova placa: ").upper()
