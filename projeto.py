@@ -256,12 +256,12 @@ class Estacionamento:
         if total > 0:
             percentual_carros = self.vagas_carro / total * 100
             percentual_motos = self.vagas_moto / total * 100
-            print("Carros:", round(percentual_carros, 1), "%")
-            print("Motos:", round(percentual_motos, 1), "%")
+            print(f"Carros: {percentual_carros:.1f}%")
+            print(f"Motos: {percentual_motos:.1f}%")
 
         if len(self.permanencias) > 0:
             media = sum(self.permanencias) / len(self.permanencias)
-            print("Permanência média:", formatar_horario(round(media)))
+            print("Permanência média:", formatar_horario(media))
 
         print(f"Faturamento: R$ {self.faturamento:.2f}")
 
